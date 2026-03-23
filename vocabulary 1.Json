@@ -1,0 +1,302 @@
+[
+  {
+    "Vocabulary": "Abundant",
+    "Used_to_describe": "a large quantity",
+    "Used_to": "describe something more than enough; plentiful",
+    "Example": "There is abundant food at the party."
+  },
+  {
+    "Vocabulary": "Accurate",
+    "Used_to_describe": "precise information",
+    "Used_to": "state something correct and exact",
+    "Example": "Her report is accurate and detailed."
+  },
+  {
+    "Vocabulary": "Adaptable",
+    "Used_to_describe": "flexibility",
+    "Used_to": "describe ability to adjust to new situations",
+    "Example": "He is adaptable to any work environment."
+  },
+  {
+    "Vocabulary": "Adequate",
+    "Used_to_describe": "sufficiency",
+    "Used_to": "show something is enough for a purpose",
+    "Example": "This room has adequate space for the meeting."
+  },
+  {
+    "Vocabulary": "Ambitious",
+    "Used_to_describe": "personality or goals",
+    "Used_to": "describe strong desire to succeed",
+    "Example": "She is ambitious and wants to become a doctor."
+  },
+  {
+    "Vocabulary": "Assertive",
+    "Used_to_describe": "confident behavior",
+    "Used_to": "express opinions confidently",
+    "Example": "Be assertive in meetings but polite."
+  },
+  {
+    "Vocabulary": "Aware",
+    "Used_to_describe": "awareness",
+    "Used_to": "show knowledge or understanding",
+    "Example": "I am aware of the new rules."
+  },
+  {
+    "Vocabulary": "Bold",
+    "Used_to_describe": "courageous actions",
+    "Used_to": "describe confidence and bravery",
+    "Example": "He made a bold decision to start his own business."
+  },
+  {
+    "Vocabulary": "Capable",
+    "Used_to_describe": "ability",
+    "Used_to": "describe ability to do something well",
+    "Example": "She is capable of handling difficult tasks."
+  },
+  {
+    "Vocabulary": "Cautious",
+    "Used_to_describe": "safety behavior",
+    "Used_to": "advise being careful to avoid problems",
+    "Example": "Be cautious while crossing the street."
+  },
+  {
+    "Vocabulary": "Charming",
+    "Used_to_describe": "personality",
+    "Used_to": "describe pleasant and attractive nature",
+    "Example": "He is a charming person everyone likes."
+  },
+  {
+    "Vocabulary": "Clear",
+    "Used_to_describe": "understanding",
+    "Used_to": "make something easy to understand",
+    "Example": "Make your instructions clear for everyone."
+  },
+  {
+    "Vocabulary": "Clever",
+    "Used_to_describe": "intelligence",
+    "Used_to": "describe quick learning ability",
+    "Example": "She is clever and solves problems quickly."
+  },
+  {
+    "Vocabulary": "Confident",
+    "Used_to_describe": "self-belief",
+    "Used_to": "describe certainty in abilities",
+    "Example": "Be confident when you speak in public."
+  },
+  {
+    "Vocabulary": "Considerate",
+    "Used_to_describe": "kindness",
+    "Used_to": "show thoughtfulness for others",
+    "Example": "Be considerate of your classmates’ opinions."
+  },
+  {
+    "Vocabulary": "Consistent",
+    "Used_to_describe": "reliability",
+    "Used_to": "describe regular and steady behavior",
+    "Example": "He is consistent in completing his work on time."
+  },
+  {
+    "Vocabulary": "Creative",
+    "Used_to_describe": "imagination",
+    "Used_to": "produce new ideas",
+    "Example": "She is creative and paints beautiful pictures."
+  },
+  {
+    "Vocabulary": "Curious",
+    "Used_to_describe": "interest",
+    "Used_to": "show eagerness to learn",
+    "Example": "I am curious about space and stars."
+  },
+  {
+    "Vocabulary": "Decisive",
+    "Used_to_describe": "decision-making",
+    "Used_to": "make quick decisions",
+    "Example": "Be decisive when choosing a career."
+  },
+  {
+    "Vocabulary": "Dependable",
+    "Used_to_describe": "reliability",
+    "Used_to": "describe trustworthiness",
+    "Example": "A dependable friend is always there for you."
+  },
+  {
+    "Vocabulary": "Determined",
+    "Used_to_describe": "strong will",
+    "Used_to": "show strong motivation",
+    "Example": "She is determined to finish the project."
+  },
+  {
+    "Vocabulary": "Efficient",
+    "Used_to_describe": "productivity",
+    "Used_to": "work without wasting time",
+    "Example": "He is efficient and completes tasks quickly."
+  },
+  {
+    "Vocabulary": "Energetic",
+    "Used_to_describe": "activity level",
+    "Used_to": "show high energy",
+    "Example": "Kids are energetic and love playing outside."
+  },
+  {
+    "Vocabulary": "Enthusiastic",
+    "Used_to_describe": "interest",
+    "Used_to": "show excitement",
+    "Example": "She is enthusiastic about learning English."
+  },
+  {
+    "Vocabulary": "Flexible",
+    "Used_to_describe": "adaptability",
+    "Used_to": "adjust easily to changes",
+    "Example": "Be flexible with your plans if something changes."
+  },
+  {
+    "Vocabulary": "Friendly",
+    "Used_to_describe": "social behavior",
+    "Used_to": "be kind and pleasant",
+    "Example": "Our neighbor is friendly and greets everyone."
+  },
+  {
+    "Vocabulary": "Generous",
+    "Used_to_describe": "kindness",
+    "Used_to": "willingness to give or share",
+    "Example": "He is generous and helps people in need."
+  },
+  {
+    "Vocabulary": "Honest",
+    "Used_to_describe": "integrity",
+    "Used_to": "tell the truth",
+    "Example": "Always be honest with your teachers."
+  },
+  {
+    "Vocabulary": "Humble",
+    "Used_to_describe": "modesty",
+    "Used_to": "not show arrogance",
+    "Example": "She is humble despite her achievements."
+  },
+  {
+    "Vocabulary": "Imaginative",
+    "Used_to_describe": "creativity",
+    "Used_to": "think creatively",
+    "Example": "Kids are imaginative and love drawing stories."
+  },
+  {
+    "Vocabulary": "Independent",
+    "Used_to_describe": "self-reliance",
+    "Used_to": "work without help",
+    "Example": "He is independent and manages his tasks alone."
+  },
+  {
+    "Vocabulary": "Innovative",
+    "Used_to_describe": "originality",
+    "Used_to": "introduce new ideas",
+    "Example": "The company is innovative and develops new apps."
+  },
+  {
+    "Vocabulary": "Kind",
+    "Used_to_describe": "good behavior",
+    "Used_to": "show care for others",
+    "Example": "Always be kind to strangers."
+  },
+  {
+    "Vocabulary": "Logical",
+    "Used_to_describe": "reasoning",
+    "Used_to": "use clear thinking",
+    "Example": "Use logical arguments to solve problems."
+  },
+  {
+    "Vocabulary": "Loyal",
+    "Used_to_describe": "relationships",
+    "Used_to": "stay faithful and supportive",
+    "Example": "She is loyal to her friends and family."
+  },
+  {
+    "Vocabulary": "Mature",
+    "Used_to_describe": "emotional development",
+    "Used_to": "behave responsibly",
+    "Example": "He is mature and handles responsibilities well."
+  },
+  {
+    "Vocabulary": "Motivated",
+    "Used_to_describe": "drive",
+    "Used_to": "show eagerness to achieve",
+    "Example": "She is motivated to improve her English."
+  },
+  {
+    "Vocabulary": "Patient",
+    "Used_to_describe": "calm behavior",
+    "Used_to": "wait calmly",
+    "Example": "Be patient while learning a new skill."
+  },
+  {
+    "Vocabulary": "Polite",
+    "Used_to_describe": "respect",
+    "Used_to": "show good manners",
+    "Example": "Always be polite to elders."
+  },
+  {
+    "Vocabulary": "Positive",
+    "Used_to_describe": "optimism",
+    "Used_to": "focus on good outcomes",
+    "Example": "Stay positive even in difficult times."
+  },
+  {
+    "Vocabulary": "Practical",
+    "Used_to_describe": "solutions",
+    "Used_to": "be realistic and useful",
+    "Example": "Take a practical approach to solve the problem."
+  },
+  {
+    "Vocabulary": "Prepared",
+    "Used_to_describe": "readiness",
+    "Used_to": "be ready for situations",
+    "Example": "Be prepared before giving a presentation."
+  },
+  {
+    "Vocabulary": "Reliable",
+    "Used_to_describe": "trustworthiness",
+    "Used_to": "be dependable",
+    "Example": "A reliable student submits homework on time."
+  },
+  {
+    "Vocabulary": "Responsible",
+    "Used_to_describe": "accountability",
+    "Used_to": "handle duties properly",
+    "Example": "Be responsible for your actions."
+  },
+  {
+    "Vocabulary": "Sensitive",
+    "Used_to_describe": "emotional awareness",
+    "Used_to": "understand others’ feelings",
+    "Example": "Be sensitive to your friend’s feelings."
+  },
+  {
+    "Vocabulary": "Skilled",
+    "Used_to_describe": "expertise",
+    "Used_to": "have special ability",
+    "Example": "He is skilled at playing the piano."
+  },
+  {
+    "Vocabulary": "Smart",
+    "Used_to_describe": "intelligence",
+    "Used_to": "learn quickly",
+    "Example": "She is smart and learns fast."
+  },
+  {
+    "Vocabulary": "Thoughtful",
+    "Used_to_describe": "kindness",
+    "Used_to": "show care and consideration",
+    "Example": "Be thoughtful when giving feedback."
+  },
+  {
+    "Vocabulary": "Understanding",
+    "Used_to_describe": "empathy",
+    "Used_to": "recognize others’ emotions",
+    "Example": "Be understanding of your friend’s problems."
+  },
+  {
+    "Vocabulary": "Wise",
+    "Used_to_describe": "judgment",
+    "Used_to": "give good advice based on experience",
+    "Example": "Listen to wise people for guidance."
+  }
+]
